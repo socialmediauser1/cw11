@@ -55,15 +55,6 @@ Key design choices:
 - **`Animated.spring`** with `useNativeDriver: true` keeps the sensor ball smooth even when JS is busy.
 - **Permissions are declared in `app.json`** under both `ios.infoPlist` and `android.permissions`, plus the `expo-camera` and `expo-location` config plugins. Missing these causes silent permission failures in production builds.
 
-## Team roles
-
-| Role | Name | Responsibility |
-| --- | --- | --- |
-| Setup / scaffolding | _TBD_ | Project init, `types.ts`, `app.json` permissions, navigation skeleton |
-| Core features A | _TBD_ | `CameraScreen` + `HapticButton` |
-| Core features B | _TBD_ | `LocationScreen` + `SensorsScreen` |
-| Demo & docs | _TBD_ | README, demo script, styling polish, device testing |
-
 ## Demo script
 
 1. **Camera tab** — show live preview, tap **Flip** (light impact), tap **Capture** (heavy impact + success notification), point out thumbnail + size metadata.
